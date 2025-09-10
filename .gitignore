@@ -1,0 +1,38 @@
+# Файлы и папки Visual Studio
+.vs/
+*.vcxproj.user
+*.vcxproj.filters
+*.vcxproj.user
+*.sln.docstates
+
+# Файлы сборки и промежуточные файлы
+bin/
+obj/
+Debug/
+Release/
+x64/
+x86/
+*.obj
+*.pch
+*.pdb
+*.ilk
+*.exp
+*.lib
+*.dll
+*.exe
+*.tlog
+*.lastbuildstate
+*.idb
+*.ipdb
+*.iobj
+*.log
+*.sdf
+*.ipch
+
+# Файлы резервных копий
+*.bak
+*.tmp
+
+# Файлы операционных систем
+.DS_Store
+Thumbs.db
